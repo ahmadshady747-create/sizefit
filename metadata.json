@@ -1,0 +1,6 @@
+{
+  "name": "مقاسي - SizeFit",
+  "description": "تطبيق ذكي لحفظ مقاسات جسمك وقراءة جداول المقاسات من لقطات الشاشة لمعرفة المقاس الأنسب لك بدقة.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
